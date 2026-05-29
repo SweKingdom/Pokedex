@@ -1,0 +1,35 @@
+#pokemon-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+    padding: 24px;
+}
+
+.poke-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 8px;
+    text-transform: capitalize;
+    cursor: pointer;
+}
+
+.poke-card img {
+    width: 96px;
+    height: 96px;
+}
+
+#pagination {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+#pagination button {
+    padding: 8px 16px;
+    cursor: pointer;
+}
